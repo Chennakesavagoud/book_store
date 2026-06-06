@@ -1,3 +1,4 @@
+
 # Online Book Store – Laravel Project
 
 A simple online book store built with Laravel 12. Admin can manage books and categories. Visitors can browse books and see recommendations from OpenLibrary API.
@@ -131,4 +132,5 @@ Bootstrap 5 (public frontend)
 Custom CSS (admin panel)
 
 OpenLibrary REST API
+
 
